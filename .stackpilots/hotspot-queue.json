@@ -2,6 +2,20 @@
   "version": 1,
   "queue": [
     {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "description": "",
+      "pubDate": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-11-29T08:49:13.566Z"
+    },
+    {
       "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
       "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
       "description": "",
@@ -16111,6 +16125,17 @@
       "links": [
         "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
         "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "files": [
+        "techcrunch-ai-2026-11-29-anthropic-denies-that-claude-is-trained-to-sabotage-work-82207b1291.mdx",
+        "techcrunch-ai-2026-11-29-sakana-ai-8217-s-ceo-says-its-homegrown-models-are-about-more-than-jap-765ab0a36b.mdx"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
       ]
     }
   ]
