@@ -2,20 +2,6 @@
   "version": 1,
   "queue": [
     {
-      "title": "How to choose the next safe step in application modernization",
-      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-      "description": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog . ]]>",
-      "pubDate": "Wed, 25 Nov 2026 15:00:00 +0000",
-      "feedKey": "github-ai",
-      "tags": [
-        "ai-tools",
-        "github-copilot",
-        "software-engineering"
-      ],
-      "score": 4,
-      "queuedAt": "2026-12-02T22:46:16.542Z"
-    },
-    {
       "title": "How do you build securely when AI is writing more of the code?",
       "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
       "description": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog . ]]>",
@@ -24,20 +10,6 @@
       "tags": [
         "ai-tools",
         "github-copilot",
-        "software-engineering"
-      ],
-      "score": 3,
-      "queuedAt": "2026-12-02T22:46:16.542Z"
-    },
-    {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "description": "",
-      "pubDate": "Wed, 02 Dec 2026 14:35:00 +0000",
-      "feedKey": "techcrunch-ai",
-      "tags": [
-        "ai-tools",
-        "industry-news",
         "software-engineering"
       ],
       "score": 3,
@@ -182,6 +154,48 @@
       ],
       "score": 2,
       "queuedAt": "2026-12-02T22:46:16.542Z"
+    },
+    {
+      "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "description": "",
+      "pubDate": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-05T09:08:33.761Z"
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "description": "",
+      "pubDate": "Fri, 04 Dec 2026 21:02:42 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-05T09:08:33.761Z"
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "description": "",
+      "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-05T09:08:33.761Z"
     },
     {
       "title": "The most important indicator in AI hasn&#8217;t turned red yet",
@@ -16628,6 +16642,17 @@
       "links": [
         "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
         "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "files": [
+        "github-ai-2026-12-05-how-to-choose-the-next-safe-step-in-application-modernization-722144225f.mdx",
+        "techcrunch-ai-2026-12-05-openai-rolls-out-dots-agent-to-chatgpt-plus-073df83ef7.mdx"
+      ],
+      "links": [
+        "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+        "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
       ]
     }
   ]
