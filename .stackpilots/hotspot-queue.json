@@ -2,34 +2,6 @@
   "version": 1,
   "queue": [
     {
-      "title": "How do you build securely when AI is writing more of the code?",
-      "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "description": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog . ]]>",
-      "pubDate": "Wed, 02 Dec 2026 18:30:34 +0000",
-      "feedKey": "github-ai",
-      "tags": [
-        "ai-tools",
-        "github-copilot",
-        "software-engineering"
-      ],
-      "score": 3,
-      "queuedAt": "2026-12-02T22:46:16.542Z"
-    },
-    {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "description": "",
-      "pubDate": "Tue, 01 Dec 2026 23:25:16 +0000",
-      "feedKey": "techcrunch-ai",
-      "tags": [
-        "ai-tools",
-        "industry-news",
-        "software-engineering"
-      ],
-      "score": 3,
-      "queuedAt": "2026-12-02T22:46:16.542Z"
-    },
-    {
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
       "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "description": "",
@@ -154,6 +126,34 @@
       ],
       "score": 2,
       "queuedAt": "2026-12-02T22:46:16.542Z"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "description": "",
+      "pubDate": "Sat, 05 Dec 2026 20:22:40 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-06T08:55:31.680Z"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "description": "",
+      "pubDate": "Sat, 05 Dec 2026 18:51:03 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-06T08:55:31.680Z"
     },
     {
       "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
@@ -16653,6 +16653,17 @@
       "links": [
         "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
         "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "files": [
+        "github-ai-2026-12-06-how-do-you-build-securely-when-ai-is-writing-more-of-the-code-ed47d5ee05.mdx",
+        "techcrunch-ai-2026-12-06-you-can-now-use-claude-by-talking-to-your-apple-watch-58ae115bcd.mdx"
+      ],
+      "links": [
+        "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+        "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
       ]
     }
   ]
