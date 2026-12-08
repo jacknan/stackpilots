@@ -2,6 +2,34 @@
   "version": 1,
   "queue": [
     {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "description": "",
+      "pubDate": "Mon, 07 Dec 2026 15:47:33 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 2,
+      "queuedAt": "2026-12-08T11:53:57.332Z"
+    },
+    {
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "description": "",
+      "pubDate": "Mon, 07 Dec 2026 13:00:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 2,
+      "queuedAt": "2026-12-08T11:53:57.332Z"
+    },
+    {
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
       "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "description": "",
@@ -112,6 +140,48 @@
       ],
       "score": 2,
       "queuedAt": "2026-12-02T22:46:16.542Z"
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "description": "",
+      "pubDate": "Mon, 07 Dec 2026 23:21:34 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-08T11:53:57.332Z"
+    },
+    {
+      "title": "Nvidia&#8217;s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "description": "",
+      "pubDate": "Mon, 07 Dec 2026 21:23:35 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-08T11:53:57.332Z"
+    },
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "description": "",
+      "pubDate": "Mon, 07 Dec 2026 20:00:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-08T11:53:57.332Z"
     },
     {
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
@@ -16675,6 +16745,17 @@
       "links": [
         "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
         "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "files": [
+        "github-ai-2026-12-08-copilot-fusion-1-among-coding-agents-at-one-third-the-cost-0d5f0719e6.mdx",
+        "techcrunch-ai-2026-12-08-inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents-d225005933.mdx"
+      ],
+      "links": [
+        "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
       ]
     }
   ]
