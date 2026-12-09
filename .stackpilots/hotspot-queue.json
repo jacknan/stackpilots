@@ -2,6 +2,48 @@
   "version": 1,
   "queue": [
     {
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 23:06:51 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 2,
+      "queuedAt": "2026-12-09T12:51:13.553Z"
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 20:32:13 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 2,
+      "queuedAt": "2026-12-09T12:51:13.553Z"
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 2,
+      "queuedAt": "2026-12-09T12:51:13.553Z"
+    },
+    {
       "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
       "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "description": "",
@@ -114,20 +156,6 @@
       "queuedAt": "2026-12-01T17:26:11.844Z"
     },
     {
-      "title": "These are the gifts developers will actually want",
-      "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-      "description": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog . ]]>",
-      "pubDate": "Tue, 24 Nov 2026 16:00:00 +0000",
-      "feedKey": "github-ai",
-      "tags": [
-        "ai-tools",
-        "github-copilot",
-        "software-engineering"
-      ],
-      "score": 2,
-      "queuedAt": "2026-12-02T22:46:16.542Z"
-    },
-    {
       "title": "Maintainers don’t need more AI bug reports. They need fixes.",
       "link": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
       "description": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports. They need fixes. appeared first on The GitHub Blog . ]]>",
@@ -140,6 +168,76 @@
       ],
       "score": 2,
       "queuedAt": "2026-12-02T22:46:16.542Z"
+    },
+    {
+      "title": "Reflection Robotics&#8217; new model aims to one-shot electronics manufacturing",
+      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "description": "",
+      "pubDate": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-09T12:51:13.553Z"
+    },
+    {
+      "title": "Secure your repository in two minutes with gh secure",
+      "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "description": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog . ]]>",
+      "pubDate": "Tue, 08 Dec 2026 20:06:26 +0000",
+      "feedKey": "github-ai",
+      "tags": [
+        "ai-tools",
+        "github-copilot",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-09T12:51:13.553Z"
+    },
+    {
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 18:04:02 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-09T12:51:13.553Z"
+    },
+    {
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 18:00:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-09T12:51:13.553Z"
+    },
+    {
+      "title": "Nothing&#8217;s $199 notetaking earbuds are the company&#8217;s first bet at AI productivity",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-09T12:51:13.553Z"
     },
     {
       "title": "Instinct and DoorDash team up for agent-led deliveries",
@@ -16756,6 +16854,17 @@
       "links": [
         "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
         "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "files": [
+        "techcrunch-ai-2026-12-09-anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-use-0c74f7b722.mdx",
+        "github-ai-2026-12-09-these-are-the-gifts-developers-will-actually-want-e0139e1f74.mdx"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+        "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/"
       ]
     }
   ]
