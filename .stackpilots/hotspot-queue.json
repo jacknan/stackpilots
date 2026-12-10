@@ -2,6 +2,20 @@
   "version": 1,
   "queue": [
     {
+      "title": "Claude&#8217;s new explore page will let you find artifacts created by your colleagues",
+      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "description": "",
+      "pubDate": "Wed, 09 Dec 2026 19:00:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 3,
+      "queuedAt": "2026-12-10T15:25:09.067Z"
+    },
+    {
       "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "description": "",
@@ -168,6 +182,104 @@
       ],
       "score": 2,
       "queuedAt": "2026-12-02T22:46:16.542Z"
+    },
+    {
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "description": "",
+      "pubDate": "Thu, 10 Dec 2026 15:20:13 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-10T15:25:09.067Z"
+    },
+    {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "description": "",
+      "pubDate": "Thu, 10 Dec 2026 02:00:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-10T15:25:09.067Z"
+    },
+    {
+      "title": "GitHub availability report: November 2026",
+      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "description": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog . ]]>",
+      "pubDate": "Thu, 10 Dec 2026 01:36:41 +0000",
+      "feedKey": "github-ai",
+      "tags": [
+        "ai-tools",
+        "github-copilot",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-10T15:25:09.067Z"
+    },
+    {
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "description": "",
+      "pubDate": "Wed, 09 Dec 2026 22:19:32 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-10T15:25:09.067Z"
+    },
+    {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "description": "",
+      "pubDate": "Wed, 09 Dec 2026 21:17:22 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-10T15:25:09.067Z"
+    },
+    {
+      "title": "AI’s Jevons paradox may be losing steam",
+      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "description": "",
+      "pubDate": "Wed, 09 Dec 2026 20:04:30 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-10T15:25:09.067Z"
+    },
+    {
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "description": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog . ]]>",
+      "pubDate": "Wed, 09 Dec 2026 17:01:50 +0000",
+      "feedKey": "github-ai",
+      "tags": [
+        "ai-tools",
+        "github-copilot",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-10T15:25:09.067Z"
     },
     {
       "title": "Reflection Robotics&#8217; new model aims to one-shot electronics manufacturing",
@@ -16865,6 +16977,17 @@
       "links": [
         "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
         "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "files": [
+        "techcrunch-ai-2026-12-10-palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-mis-29a981084b.mdx",
+        "github-ai-2026-12-10-creative-coding-from-algoraves-to-quantum-computing-6f38421ab6.mdx"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+        "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/"
       ]
     }
   ]
