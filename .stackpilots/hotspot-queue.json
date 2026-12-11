@@ -2,18 +2,60 @@
   "version": 1,
   "queue": [
     {
-      "title": "Claude&#8217;s new explore page will let you find artifacts created by your colleagues",
-      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
       "description": "",
-      "pubDate": "Wed, 09 Dec 2026 19:00:00 +0000",
+      "pubDate": "Fri, 11 Dec 2026 16:05:06 +0000",
       "feedKey": "techcrunch-ai",
       "tags": [
         "ai-tools",
         "industry-news",
         "software-engineering"
       ],
-      "score": 3,
-      "queuedAt": "2026-12-10T15:25:09.067Z"
+      "score": 2,
+      "queuedAt": "2026-12-11T16:27:27.088Z"
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "description": "",
+      "pubDate": "Fri, 11 Dec 2026 07:41:20 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 2,
+      "queuedAt": "2026-12-11T16:27:27.088Z"
+    },
+    {
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "description": "",
+      "pubDate": "Thu, 10 Dec 2026 21:14:59 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 2,
+      "queuedAt": "2026-12-11T16:27:27.088Z"
+    },
+    {
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "description": "",
+      "pubDate": "Thu, 10 Dec 2026 16:39:55 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 2,
+      "queuedAt": "2026-12-11T16:27:27.088Z"
     },
     {
       "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
@@ -170,18 +212,46 @@
       "queuedAt": "2026-12-01T17:26:11.844Z"
     },
     {
-      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-      "link": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-      "description": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports. They need fixes. appeared first on The GitHub Blog . ]]>",
-      "pubDate": "Tue, 17 Nov 2026 18:29:29 +0000",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "description": "",
+      "pubDate": "Fri, 11 Dec 2026 16:10:27 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-11T16:27:27.088Z"
+    },
+    {
+      "title": "Update on the May 2026 GitHub security incident",
+      "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "description": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog . ]]>",
+      "pubDate": "Thu, 10 Dec 2026 22:01:44 +0000",
       "feedKey": "github-ai",
       "tags": [
         "ai-tools",
         "github-copilot",
         "software-engineering"
       ],
-      "score": 2,
-      "queuedAt": "2026-12-02T22:46:16.542Z"
+      "score": 1,
+      "queuedAt": "2026-12-11T16:27:27.088Z"
+    },
+    {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "description": "",
+      "pubDate": "Thu, 10 Dec 2026 18:49:39 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-11T16:27:27.088Z"
     },
     {
       "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
@@ -16988,6 +17058,17 @@
       "links": [
         "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
         "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "files": [
+        "techcrunch-ai-2026-12-11-claude-8217-s-new-explore-page-will-let-you-find-artifacts-created-by--827b8056b7.mdx",
+        "github-ai-2026-12-11-maintainers-don-t-need-more-ai-bug-reports-they-need-fixes-f73f4dd962.mdx"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+        "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/"
       ]
     }
   ]
