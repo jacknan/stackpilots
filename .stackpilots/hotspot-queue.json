@@ -2,20 +2,6 @@
   "version": 1,
   "queue": [
     {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "description": "",
-      "pubDate": "Fri, 11 Dec 2026 16:05:06 +0000",
-      "feedKey": "techcrunch-ai",
-      "tags": [
-        "ai-tools",
-        "industry-news",
-        "software-engineering"
-      ],
-      "score": 2,
-      "queuedAt": "2026-12-11T16:27:27.088Z"
-    },
-    {
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
       "description": "",
@@ -212,6 +198,20 @@
       "queuedAt": "2026-12-01T17:26:11.844Z"
     },
     {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "description": "",
+      "pubDate": "Fri, 11 Dec 2026 20:57:05 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-12T15:37:57.668Z"
+    },
+    {
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
       "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "description": "",
@@ -220,20 +220,6 @@
       "tags": [
         "ai-tools",
         "industry-news",
-        "software-engineering"
-      ],
-      "score": 1,
-      "queuedAt": "2026-12-11T16:27:27.088Z"
-    },
-    {
-      "title": "Update on the May 2026 GitHub security incident",
-      "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "description": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog . ]]>",
-      "pubDate": "Thu, 10 Dec 2026 22:01:44 +0000",
-      "feedKey": "github-ai",
-      "tags": [
-        "ai-tools",
-        "github-copilot",
         "software-engineering"
       ],
       "score": 1,
@@ -17069,6 +17055,17 @@
       "links": [
         "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
         "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "files": [
+        "techcrunch-ai-2026-12-12-sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai-2d350c2846.mdx",
+        "github-ai-2026-12-12-update-on-the-may-2026-github-security-incident-55d125d93b.mdx"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+        "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
       ]
     }
   ]
