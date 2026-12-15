@@ -2,6 +2,62 @@
   "version": 1,
   "queue": [
     {
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "description": "",
+      "pubDate": "Tue, 15 Dec 2026 12:24:20 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 3,
+      "queuedAt": "2026-12-15T20:21:55.264Z"
+    },
+    {
+      "title": "AI agents are running into a busywork problem",
+      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "description": "",
+      "pubDate": "Tue, 15 Dec 2026 19:48:51 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 2,
+      "queuedAt": "2026-12-15T20:21:55.264Z"
+    },
+    {
+      "title": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "description": "",
+      "pubDate": "Tue, 15 Dec 2026 12:41:58 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 2,
+      "queuedAt": "2026-12-15T20:21:55.264Z"
+    },
+    {
+      "title": "Apple says Siri Recap and Live Rewind won&#8217;t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "description": "",
+      "pubDate": "Mon, 14 Dec 2026 19:32:28 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 2,
+      "queuedAt": "2026-12-15T20:21:55.264Z"
+    },
+    {
       "title": "Google engineer resigns over ‘reckless pace of AI development’",
       "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
       "description": "",
@@ -182,6 +238,90 @@
       ],
       "score": 2,
       "queuedAt": "2026-12-01T17:26:11.844Z"
+    },
+    {
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "description": "",
+      "pubDate": "Tue, 15 Dec 2026 15:11:14 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-15T20:21:55.264Z"
+    },
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it&#8217;s &#8216;fully funded&#8217; through 2030 for its AI build-out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "description": "",
+      "pubDate": "Tue, 15 Dec 2026 00:46:47 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-15T20:21:55.264Z"
+    },
+    {
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "description": "",
+      "pubDate": "Mon, 14 Dec 2026 20:41:52 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-15T20:21:55.264Z"
+    },
+    {
+      "title": "OpenAI&#8217;s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "description": "",
+      "pubDate": "Mon, 14 Dec 2026 19:38:11 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-15T20:21:55.264Z"
+    },
+    {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "description": "",
+      "pubDate": "Mon, 14 Dec 2026 17:00:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-15T20:21:55.264Z"
+    },
+    {
+      "title": "Google&#8217;s new Gemini agent takes on Muse and Instinct",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "description": "",
+      "pubDate": "Mon, 14 Dec 2026 17:00:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-15T20:21:55.264Z"
     },
     {
       "title": "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
@@ -17102,6 +17242,17 @@
       "links": [
         "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
         "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "files": [
+        "github-ai-2026-12-15-how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks-1f05009978.mdx",
+        "techcrunch-ai-2026-12-15-freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools-f95f531be0.mdx"
+      ],
+      "links": [
+        "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+        "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
       ]
     }
   ]
