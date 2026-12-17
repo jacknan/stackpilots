@@ -240,6 +240,104 @@
       "queuedAt": "2026-12-01T17:26:11.844Z"
     },
     {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "description": "",
+      "pubDate": "Thu, 17 Dec 2026 04:53:24 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-17T07:20:34.209Z"
+    },
+    {
+      "title": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "description": "",
+      "pubDate": "Thu, 17 Dec 2026 01:09:22 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-17T07:20:34.209Z"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "description": "",
+      "pubDate": "Thu, 17 Dec 2026 00:21:58 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-17T07:20:34.209Z"
+    },
+    {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "description": "",
+      "pubDate": "Wed, 16 Dec 2026 20:48:54 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-17T07:20:34.209Z"
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "description": "",
+      "pubDate": "Wed, 16 Dec 2026 20:38:07 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-17T07:20:34.209Z"
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "description": "",
+      "pubDate": "Wed, 16 Dec 2026 17:39:53 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-17T07:20:34.209Z"
+    },
+    {
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "description": "",
+      "pubDate": "Wed, 16 Dec 2026 15:54:58 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-17T07:20:34.209Z"
+    },
+    {
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
       "description": "",
@@ -17292,6 +17390,17 @@
       "links": [
         "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
         "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "files": [
+        "techcrunch-ai-2026-12-17-cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b-c819d0ec67.mdx",
+        "github-ai-2026-12-17-how-to-use-evals-to-make-github-copilot-more-effective-f3c823453d.mdx"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+        "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
       ]
     }
   ]
