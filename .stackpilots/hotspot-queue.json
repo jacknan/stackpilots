@@ -2,18 +2,46 @@
   "version": 1,
   "queue": [
     {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "description": "",
-      "pubDate": "Tue, 15 Dec 2026 12:24:20 +0000",
+      "pubDate": "Fri, 18 Dec 2026 23:43:27 +0000",
       "feedKey": "techcrunch-ai",
       "tags": [
         "ai-tools",
         "industry-news",
         "software-engineering"
       ],
-      "score": 3,
-      "queuedAt": "2026-12-15T20:21:55.264Z"
+      "score": 2,
+      "queuedAt": "2026-12-19T06:20:29.876Z"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "description": "",
+      "pubDate": "Fri, 18 Dec 2026 20:48:26 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 2,
+      "queuedAt": "2026-12-19T06:20:29.876Z"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "description": "",
+      "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 2,
+      "queuedAt": "2026-12-19T06:20:29.876Z"
     },
     {
       "title": "AI agents are running into a busywork problem",
@@ -238,6 +266,20 @@
       ],
       "score": 2,
       "queuedAt": "2026-12-01T17:26:11.844Z"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "description": "",
+      "pubDate": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-19T06:20:29.876Z"
     },
     {
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -17468,6 +17510,17 @@
       "links": [
         "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
         "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "files": [
+        "techcrunch-ai-2026-12-19-claude-now-lets-you-create-widgets-on-ios-and-android-81906828a5.mdx",
+        "github-ai-2026-12-19-adding-custom-codeql-queries-to-code-scanning-d5a31a4140.mdx"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+        "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
       ]
     }
   ]
