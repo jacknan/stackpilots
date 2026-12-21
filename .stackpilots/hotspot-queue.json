@@ -2,20 +2,6 @@
   "version": 1,
   "queue": [
     {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "description": "",
-      "pubDate": "Fri, 18 Dec 2026 20:48:26 +0000",
-      "feedKey": "techcrunch-ai",
-      "tags": [
-        "ai-tools",
-        "industry-news",
-        "software-engineering"
-      ],
-      "score": 2,
-      "queuedAt": "2026-12-19T06:20:29.876Z"
-    },
-    {
       "title": "OpenAI adds live video chat to ChatGPT",
       "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "description": "",
@@ -252,6 +238,62 @@
       ],
       "score": 2,
       "queuedAt": "2026-12-01T17:26:11.844Z"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "description": "",
+      "pubDate": "Mon, 21 Dec 2026 01:00:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-21T07:19:14.700Z"
+    },
+    {
+      "title": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "description": "",
+      "pubDate": "Sun, 20 Dec 2026 21:48:42 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-21T07:19:14.700Z"
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "description": "",
+      "pubDate": "Sun, 20 Dec 2026 17:26:34 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-21T07:19:14.700Z"
+    },
+    {
+      "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "description": "",
+      "pubDate": "Sun, 20 Dec 2026 16:10:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-21T07:19:14.700Z"
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -1526,20 +1568,6 @@
       ],
       "score": 1,
       "queuedAt": "2026-11-18T08:35:10.762Z"
-    },
-    {
-      "title": "Building the Agent Host Protocol for sessions that continue across devices",
-      "link": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
-      "description": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog . ]]>",
-      "pubDate": "Tue, 17 Nov 2026 18:20:40 +0000",
-      "feedKey": "github-ai",
-      "tags": [
-        "ai-tools",
-        "github-copilot",
-        "software-engineering"
-      ],
-      "score": 1,
-      "queuedAt": "2026-12-02T22:46:16.542Z"
     },
     {
       "title": "Jordan Belfort’s new AI voice startup, Tone, wants to sell like the &#8216;Wolf of Wall Street&#8217;",
@@ -17532,6 +17560,17 @@
       "links": [
         "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
         "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "files": [
+        "techcrunch-ai-2026-12-21-anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-accel-d62a01499d.mdx",
+        "github-ai-2026-12-21-building-the-agent-host-protocol-for-sessions-that-continue-across-dev-9e8f450509.mdx"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/"
       ]
     }
   ]
