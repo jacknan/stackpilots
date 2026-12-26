@@ -2,34 +2,6 @@
   "version": 1,
   "queue": [
     {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "description": "",
-      "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
-      "feedKey": "techcrunch-ai",
-      "tags": [
-        "ai-tools",
-        "industry-news",
-        "software-engineering"
-      ],
-      "score": 2,
-      "queuedAt": "2026-12-24T07:28:34.096Z"
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "description": "",
-      "pubDate": "Tue, 22 Dec 2026 20:43:51 +0000",
-      "feedKey": "techcrunch-ai",
-      "tags": [
-        "ai-tools",
-        "industry-news",
-        "software-engineering"
-      ],
-      "score": 2,
-      "queuedAt": "2026-12-23T07:17:49.155Z"
-    },
-    {
       "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
       "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
       "description": "",
@@ -322,6 +294,20 @@
       ],
       "score": 2,
       "queuedAt": "2026-12-01T17:26:11.844Z"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "description": "",
+      "pubDate": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2026-12-26T07:19:25.335Z"
     },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
@@ -17797,6 +17783,17 @@
       "links": [
         "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
         "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "files": [
+        "techcrunch-ai-2026-12-26-palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-thr-f5c85fb931.mdx",
+        "techcrunch-ai-2026-12-26-ai-agents-are-asking-questions-about-their-consciousness-a48bb21134.mdx"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+        "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
       ]
     }
   ]
