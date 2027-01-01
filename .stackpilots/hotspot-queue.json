@@ -2,34 +2,6 @@
   "version": 1,
   "queue": [
     {
-      "title": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "description": "",
-      "pubDate": "Tue, 15 Dec 2026 12:41:58 +0000",
-      "feedKey": "techcrunch-ai",
-      "tags": [
-        "ai-tools",
-        "industry-news",
-        "software-engineering"
-      ],
-      "score": 2,
-      "queuedAt": "2026-12-15T20:21:55.264Z"
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won&#8217;t ship with its latest software update",
-      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "description": "",
-      "pubDate": "Mon, 14 Dec 2026 19:32:28 +0000",
-      "feedKey": "techcrunch-ai",
-      "tags": [
-        "ai-tools",
-        "industry-news",
-        "software-engineering"
-      ],
-      "score": 2,
-      "queuedAt": "2026-12-15T20:21:55.264Z"
-    },
-    {
       "title": "Google engineer resigns over ‘reckless pace of AI development’",
       "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
       "description": "",
@@ -210,6 +182,34 @@
       ],
       "score": 2,
       "queuedAt": "2026-12-01T17:26:11.844Z"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "description": "",
+      "pubDate": "Thu, 31 Dec 2026 19:27:58 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2027-01-01T08:27:36.062Z"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "description": "",
+      "pubDate": "Thu, 31 Dec 2026 18:30:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2027-01-01T08:27:36.062Z"
     },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -17905,6 +17905,17 @@
       "links": [
         "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
         "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "files": [
+        "techcrunch-ai-2027-01-01-uk-8217-s-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocke-3d0dfa0d47.mdx",
+        "techcrunch-ai-2027-01-01-apple-says-siri-recap-and-live-rewind-won-8217-t-ship-with-its-latest--91f91bd975.mdx"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+        "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
       ]
     }
   ]
