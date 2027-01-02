@@ -2,34 +2,6 @@
   "version": 1,
   "queue": [
     {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "description": "",
-      "pubDate": "Thu, 10 Dec 2026 21:14:59 +0000",
-      "feedKey": "techcrunch-ai",
-      "tags": [
-        "ai-tools",
-        "industry-news",
-        "software-engineering"
-      ],
-      "score": 2,
-      "queuedAt": "2026-12-11T16:27:27.088Z"
-    },
-    {
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "description": "",
-      "pubDate": "Thu, 10 Dec 2026 16:39:55 +0000",
-      "feedKey": "techcrunch-ai",
-      "tags": [
-        "ai-tools",
-        "industry-news",
-        "software-engineering"
-      ],
-      "score": 2,
-      "queuedAt": "2026-12-11T16:27:27.088Z"
-    },
-    {
       "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "description": "",
@@ -182,6 +154,20 @@
       ],
       "score": 2,
       "queuedAt": "2026-12-01T17:26:11.844Z"
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "description": "",
+      "pubDate": "Fri, 01 Jan 2027 18:00:00 +0000",
+      "feedKey": "techcrunch-ai",
+      "tags": [
+        "ai-tools",
+        "industry-news",
+        "software-engineering"
+      ],
+      "score": 1,
+      "queuedAt": "2027-01-02T07:46:57.750Z"
     },
     {
       "title": "AI is coming up with math that even experts find strange",
@@ -17916,6 +17902,17 @@
       "links": [
         "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
         "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "files": [
+        "techcrunch-ai-2027-01-02-google-engineer-resigns-over-reckless-pace-of-ai-development-8163b3f105.mdx",
+        "techcrunch-ai-2027-01-02-instinct-brings-its-ai-agent-to-google-messages-with-rcs-support-b8e631073d.mdx"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+        "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
       ]
     }
   ]
